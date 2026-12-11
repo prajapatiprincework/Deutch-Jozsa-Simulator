@@ -1,0 +1,12 @@
+Deutsch–Jozsa circuit (conceptual)
+q0: |0> ──H────●────H────M── c0
+                 │
+q1: |0> ──H───┼────H────M── c1
+                 │
+q2: |0> ──H───┼────H────M── c2
+                 │
+q3: |1> ──H────⊕────────────
+              Oracle f(x0,x1,x2)=x0
+
+The CNOT control is q0 and target is ancilla q3.
+Qiskit displays measured classical bits as c2 c1 c0, so result is 001.
